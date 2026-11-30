@@ -31,9 +31,15 @@
         entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
       }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" })
     : null;
-  // duplicate each marquee row once so the horizontal auto-scroll loops seamlessly
+  // duplicate each marquee row so the horizontal auto-scroll loops seamlessly.
+  // Hidden tiles are skipped, and short rows are repeated first so one pass is
+  // wider than the screen (otherwise the loop shows an empty gap).
   $$(".marquee-track").forEach((track) => {
-    Array.from(track.children).forEach((tile) => track.appendChild(tile.cloneNode(true)));
+    const tiles = Array.from(track.children).filter((t) => !t.hidden);
+    if (!tiles.length) return;
+    const pass = tiles.slice();
+    while (pass.length < 8) tiles.forEach((t) => { const c = t.cloneNode(true); track.appendChild(c); pass.push(c); });
+    pass.forEach((t) => track.appendChild(t.cloneNode(true)));
   });
   const observeReveals = () => $$(".reveal:not(.in)").forEach((el) => io ? io.observe(el) : el.classList.add("in"));
   observeReveals();

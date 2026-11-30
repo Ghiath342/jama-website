@@ -11,7 +11,8 @@
      video  : optional — plays first in the details window
      photos : optional — extra pictures for the details window (layouts, interiors…)
      special: true → no fixed price ("Request a price from JAMA")
-   Models are listed in code order; the home page shows the first six.
+     hidden : true → kept in the list but not shown anywhere on the site (delete the flag to show it again)
+   Models are listed in code order (hidden ones skipped); the home page shows the first six.
    ========================================================================== */
 // Prices are hidden for now. Set to true to show them again (cards, details window, contact form).
 const SHOW_PRICES = false;
@@ -28,27 +29,27 @@ const JAMA_MODELS = [
   { code: "004", img: "assets/img/models/m26.jpg", floors: 2, special: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
   { code: "005", img: "assets/img/models/m27.jpg", floors: 2, special: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
   { code: "006", img: "assets/img/models/m25.jpg", floors: 2, special: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
-  { code: "007", img: "assets/img/models/m04.jpg", floors: 2, special: true, name: { en: "Two Floors Family House", ar: "منزل عائلي بطابقين" } },
-  { code: "008", img: "assets/img/models/m05.jpg", floors: 2, special: true, name: { en: "Two Floors House", ar: "منزل بطابقين" } },
-  { code: "009", img: "assets/img/models/m06.jpg", floors: 2, special: true, name: { en: "Two Floors House", ar: "منزل بطابقين" } },
-  { code: "010", img: "assets/img/models/m07.jpg", floors: 1, special: true, name: { en: "One Floor Cabin", ar: "كابينة بطابق واحد" } },
-  { code: "011", img: "assets/img/models/m08.jpg", floors: 1, special: true, name: { en: "Compact Units", ar: "وحدات مدمجة" } },
-  { code: "012", img: "assets/img/models/m09.jpg", floors: 2, special: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
-  { code: "013", img: "assets/img/models/m10.jpg", floors: 2, special: true, name: { en: "Two Floors House", ar: "منزل بطابقين" } },
-  { code: "014", img: "assets/img/models/m11.jpg", floors: 1, special: true, name: { en: "One Floor House", ar: "منزل بطابق واحد" } },
-  { code: "015", img: "assets/img/models/m12.jpg", floors: 2, special: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
-  { code: "016", img: "assets/img/models/m13.jpg", floors: 1, special: true, name: { en: "One Floor Cottage", ar: "كوخ بطابق واحد" } },
-  { code: "017", img: "assets/img/models/m14.jpg", floors: 1, special: true, name: { en: "One Floor House", ar: "منزل بطابق واحد" } },
-  { code: "018", img: "assets/img/models/m15.jpg", floors: 2, special: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
-  { code: "019", img: "assets/img/models/m03.jpg", floors: 2, special: true, name: { en: "Two Floors Cottage", ar: "كوخ بطابقين" } },
-  { code: "020", img: "assets/img/models/m17.jpg", floors: 2, special: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
-  { code: "021", img: "assets/img/models/m18.jpg", floors: 2, special: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
-  { code: "022", img: "assets/img/models/m01.jpg", floors: 1, video: "assets/video/model-022.mp4", photos: ["assets/img/models/m01-layout.jpg"], name: { en: "One Floor House", ar: "منزل بطابق واحد" } },
-  { code: "023", img: "assets/img/models/m02.jpg", floors: 2, area: 180, rate: 236, video: "assets/video/model-023.mp4", name: { en: "Two Floors Modern Luxury Villa", ar: "فيلا فاخرة عصرية بطابقين" } },
-  { code: "024", img: "assets/img/models/m19.jpg", floors: 2, video: "assets/video/model-024.mp4", name: { en: "Two Floors Modern Villa", ar: "فيلا عصرية بطابقين" } },
-  { code: "025", img: "assets/img/models/m16.jpg", floors: 2, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
-  { code: "026", img: "assets/img/models/m20.jpg", floors: 2, video: "assets/video/model-026.mp4", name: { en: "Two Floors Modern Villa", ar: "فيلا عصرية بطابقين" } },
-  { code: "027", img: "assets/img/models/m21.jpg", floors: 2, video: "assets/video/model-027.mp4", name: { en: "Two Floors Modern Villa", ar: "فيلا عصرية بطابقين" } },
+  { code: "007", img: "assets/img/models/m04.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors Family House", ar: "منزل عائلي بطابقين" } },
+  { code: "008", img: "assets/img/models/m05.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors House", ar: "منزل بطابقين" } },
+  { code: "009", img: "assets/img/models/m06.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors House", ar: "منزل بطابقين" } },
+  { code: "010", img: "assets/img/models/m07.jpg", floors: 1, special: true, hidden: true, name: { en: "One Floor Cabin", ar: "كابينة بطابق واحد" } },
+  { code: "011", img: "assets/img/models/m08.jpg", floors: 1, special: true, hidden: true, name: { en: "Compact Units", ar: "وحدات مدمجة" } },
+  { code: "012", img: "assets/img/models/m09.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
+  { code: "013", img: "assets/img/models/m10.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors House", ar: "منزل بطابقين" } },
+  { code: "014", img: "assets/img/models/m11.jpg", floors: 1, special: true, hidden: true, name: { en: "One Floor House", ar: "منزل بطابق واحد" } },
+  { code: "015", img: "assets/img/models/m12.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
+  { code: "016", img: "assets/img/models/m13.jpg", floors: 1, special: true, hidden: true, name: { en: "One Floor Cottage", ar: "كوخ بطابق واحد" } },
+  { code: "017", img: "assets/img/models/m14.jpg", floors: 1, special: true, hidden: true, name: { en: "One Floor House", ar: "منزل بطابق واحد" } },
+  { code: "018", img: "assets/img/models/m15.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
+  { code: "019", img: "assets/img/models/m03.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors Cottage", ar: "كوخ بطابقين" } },
+  { code: "020", img: "assets/img/models/m17.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
+  { code: "021", img: "assets/img/models/m18.jpg", floors: 2, special: true, hidden: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
+  { code: "022", img: "assets/img/models/m01.jpg", floors: 1, video: "assets/video/model-022.mp4", photos: ["assets/img/models/m01-layout.jpg"], hidden: true, name: { en: "One Floor House", ar: "منزل بطابق واحد" } },
+  { code: "023", img: "assets/img/models/m02.jpg", floors: 2, area: 180, rate: 236, video: "assets/video/model-023.mp4", hidden: true, name: { en: "Two Floors Modern Luxury Villa", ar: "فيلا فاخرة عصرية بطابقين" } },
+  { code: "024", img: "assets/img/models/m19.jpg", floors: 2, video: "assets/video/model-024.mp4", hidden: true, name: { en: "Two Floors Modern Villa", ar: "فيلا عصرية بطابقين" } },
+  { code: "025", img: "assets/img/models/m16.jpg", floors: 2, hidden: true, name: { en: "Two Floors Villa", ar: "فيلا بطابقين" } },
+  { code: "026", img: "assets/img/models/m20.jpg", floors: 2, video: "assets/video/model-026.mp4", hidden: true, name: { en: "Two Floors Modern Villa", ar: "فيلا عصرية بطابقين" } },
+  { code: "027", img: "assets/img/models/m21.jpg", floors: 2, video: "assets/video/model-027.mp4", hidden: true, name: { en: "Two Floors Modern Villa", ar: "فيلا عصرية بطابقين" } },
 ];
 
 (function () {
@@ -63,7 +64,7 @@ const JAMA_MODELS = [
   const ICON_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
   const onHomePage = !!document.querySelector("#contact form");
   // listed in code order
-  const ORDERED = JAMA_MODELS.slice();
+  const ORDERED = JAMA_MODELS.filter((m) => !m.hidden);
 
   // area, rate and total for a model (own values win over the floor default)
   const priceOf = (m) => {
@@ -136,7 +137,7 @@ const JAMA_MODELS = [
   }
 
   function openDetails(code) {
-    const m = JAMA_MODELS.find((x) => x.code === code);
+    const m = ORDERED.find((x) => x.code === code);
     if (!m) return;
     const p = priceOf(m);
     // video first (if any), then the main photo, then any extra photos
@@ -212,12 +213,12 @@ const JAMA_MODELS = [
   const sel = document.getElementById("contact-model");
   if (sel) {
     Array.from(sel.options).slice(1).forEach((o) => o.remove());
-    JAMA_MODELS.forEach((m) => sel.add(new Option(m.code + " — " + m.name.en, m.code + " — " + m.name.en)));
+    ORDERED.forEach((m) => sel.add(new Option(m.code + " — " + m.name.en, m.code + " — " + m.name.en)));
   }
 
   /* ---- Fill the inquiry form for a chosen model ------------------------- */
   function fillContact(code) {
-    const m = JAMA_MODELS.find((x) => x.code === code);
+    const m = ORDERED.find((x) => x.code === code);
     const form = document.querySelector("#contact form");
     if (!m || !form) return false;
     const ar = document.documentElement.getAttribute("lang") === "ar";
@@ -267,5 +268,5 @@ const JAMA_MODELS = [
     else fillContact(fromUrl);
   }
 
-  document.querySelectorAll("[data-models-count]").forEach((el) => { el.textContent = JAMA_MODELS.length; });
+  document.querySelectorAll("[data-models-count]").forEach((el) => { el.textContent = ORDERED.length; });
 })();

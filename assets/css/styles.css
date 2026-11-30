@@ -1343,3 +1343,6 @@ html[lang="ar"] .mdl-fob { letter-spacing: 0; font-size: .74rem; white-space: no
   .bsys-card:nth-child(5) { grid-column: span 1; }
   .bsys-stats > div { padding: 14px 16px; }
 }
+
+/* anything marked hidden stays hidden, even if a class sets display */
+[hidden] { display: none !important; }
